@@ -217,7 +217,7 @@ window.AppData = (function () {
     version: DATA_VERSION,
     seedId: SEED_ID,
     profile: {
-      name: '李同学',
+      name: '李柠宇',
       studentId: '202500000000',
       college: '经济学院',
       school: '山东财经大学',
