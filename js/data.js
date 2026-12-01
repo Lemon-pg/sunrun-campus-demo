@@ -4,9 +4,9 @@
 window.AppData = (function () {
   'use strict';
 
-  const STORAGE_KEY = 'sunrun-campus:v3';
-  const DATA_VERSION = 3;
-  const SEED_ID = 'completed-51-v3';
+  const STORAGE_KEY = 'sunrun-campus:v4';
+  const DATA_VERSION = 4;
+  const SEED_ID = 'completed-51-v4';
 
   /* 演示时钟：固定在学期内的一个周四上午，方便展示完整学期进度 */
   const DEMO_NOW = '2026-10-30T16:44:00+08:00';
@@ -238,7 +238,7 @@ window.AppData = (function () {
 
   function load() {
     try {
-      ['sunrun-campus:v1', 'sunrun-campus:v2'].forEach((k) => localStorage.removeItem(k));
+      ['sunrun-campus:v1', 'sunrun-campus:v2', 'sunrun-campus:v3'].forEach((k) => localStorage.removeItem(k));
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
